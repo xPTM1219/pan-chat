@@ -1,6 +1,9 @@
 # Folders
 .termide/
 target/
+.vscode/
+.metals/
 
 # Files
 *.log
+*.class
